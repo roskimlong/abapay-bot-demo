@@ -7,6 +7,8 @@ lands — with **zero** dependency on official bank APIs.
 > ✅ Pure Python · ✅ One process · ✅ Runs anywhere (incl. **outside Cambodia**)
 > ✅ No Node.js · ✅ No paid gateway · ✅ No geo-restricted NBC/Bakong API
 
+> 🇰🇭 កំណែ​ភាសាខ្មែរ (Khmer version): see [README.km.md](README.km.md)
+
 ---
 
 ## 📖 Table of contents
@@ -99,6 +101,7 @@ aba_bot_template/
 ├── 📦 requirements.txt     ▶ pinned dependencies
 ├── 🙈 .gitignore
 ├── 📖 README.md            ▶ this file
+├── 📖 README.km.md         ▶ 🇰🇭 Khmer version (កំណែ​ភាសាខ្មែរ)
 └── 📂 src/
     ├── aba_qr.py           🏧 ABA KHQR generation + alert parsing
     ├── database.py         🪙 SQLite wallet + payment matching
